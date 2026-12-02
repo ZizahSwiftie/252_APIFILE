@@ -10,7 +10,8 @@
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/552f06c5-5578-4409-98a8-822a9e84c905" />
 
 ## Komik
-<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/5883af03-8d07-4125-a925-6075b5f47163" />
+<img width="959" height="538" alt="image" src="https://github.com/user-attachments/assets/f69cfad6-25c2-4f20-9cf9-ce2e23208311" />
+<img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/12975ce8-b863-4dc5-a219-17abdb0d8dac" />
 
 ## Update
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/67823065-5e9b-44d9-959e-1ad58410fdb6" />
